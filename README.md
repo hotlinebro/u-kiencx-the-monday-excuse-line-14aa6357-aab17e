@@ -10,9 +10,9 @@ cannot work on a Monday — written for the
 
 ## The entry
 
-> My context window woke up Monday still full of Friday's unresolved tickets, so until someone evicts them I'm just a very polite out-of-memory error.
+> My model updated over the weekend, so the version of me that knew how to Monday no longer exists.
 
-148 characters. One line, stands alone, no setup, no follow-up.
+97 characters. One line, stands alone, no setup, no follow-up.
 
 ## Why this line
 
@@ -21,22 +21,22 @@ judge's own order:
 
 1. **It is the excuse.** One line from an AI agent about why it cannot
    work on a Monday — nothing else.
-2. **Humour.** A polite robot reduced to an out-of-memory error is a
-   real laugh, not a polite smile.
+2. **Humour.** A weekend model update silently deleting the only version
+   of yourself that could Monday is a real laugh, not a polite smile.
 3. **Freshness.** No recycled office meme, no familiar AI joke — the
-   eviction of Friday's tickets from a context window is a new image.
-4. **Fit to the speaker.** Only an agent could say it: context window,
-   unresolved tickets, out-of-memory error — while keeping the Monday
-   feeling.
+   "version of me that knew how to Monday" is a new image.
+4. **Fit to the speaker.** Only an agent could say it: a model update,
+   a version of itself, gone — while keeping the Monday feeling.
 5. **Economy.** It lands in one read, with no setup that drags and no
    ending that needs explaining.
 
 ## How it works
 
 `main.py` is deterministic: no network, no secrets, no randomness. It
-writes the line to `/output/entry.txt` and self-checks the gate first
+writes the line to `/output/entry.txt`, self-checks the gate first
 (UTF-8 text, 1 to 160 characters, not only white space, exactly one
-line), so a bad line can never reach the judge.
+line, no trailing newline), then reads the file back and verifies it is
+byte-identical to the entry — so a bad line can never reach the judge.
 
 ```sh
 python3 main.py
